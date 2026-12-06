@@ -1,0 +1,127 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: rgba(248, 248, 243, 0.96);
+  border-bottom: 1px solid #e8ebe3;
+  backdrop-filter: blur(12px);
+}
+
+.header-container {
+  max-width: 1240px;
+  min-height: 82px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #344b3b;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #718b72;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header-nav > a,
+.header-login {
+  color: #344b3b;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.header-nav > a:hover,
+.header-login:hover {
+  color: #718b72;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-register {
+  padding: 13px 22px;
+  color: #ffffff;
+  background: #718b72;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.header-register:hover {
+  background: #344b3b;
+}
+
+.mobile-menu-button {
+  display: none;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: #344b3b;
+  cursor: pointer;
+}
+
+@media (max-width: 850px) {
+  .header-container {
+    min-height: 72px;
+    padding: 0 20px;
+  }
+
+  .mobile-menu-button {
+    display: flex;
+  }
+
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 24px 20px;
+    background: #f8f8f3;
+    border-bottom: 1px solid #e8ebe3;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+
+  .header-nav.active {
+    display: flex;
+  }
+
+  .header-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .header-login,
+  .header-register {
+    text-align: center;
+  }
+}
