@@ -1,10 +1,5 @@
 # PetCare — выгул животных
 
-Запуск:
-
-    npm install
-    npm run dev
-
 Демо-аккаунты:
 - пользователь: user@petcare.com / user123
 - администратор: admin@petcare.com / admin123
